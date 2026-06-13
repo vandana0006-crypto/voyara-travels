@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Voyara Travels</title>
+  <meta name="description" content="Get in touch with Voyara Travels. We answer every inquiry within 24 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Voyara<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Let's Plan Your Trip</h1>
+      <p>Tell us where your imagination is wandering. We'll take it from there.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form fade-in" novalidate>
+          <div class="form-row">
+            <div class="form-group"><label>Full Name</label><input type="text" name="name" required placeholder="Jane Doe"></div>
+            <div class="form-group"><label>Email</label><input type="email" name="email" required placeholder="jane@example.com"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Phone</label><input type="tel" name="phone" placeholder="+1 555 010 2024"></div>
+            <div class="form-group"><label>Travel Date</label><input type="date" name="date"></div>
+          </div>
+          <div class="form-group"><label>Destination of Interest</label>
+            <select name="destination">
+              <option value="">Choose one...</option>
+              <option>Bali, Indonesia</option><option>Paris, France</option><option>Tokyo, Japan</option>
+              <option>Santorini, Greece</option><option>New York, USA</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea name="message" rows="4" placeholder="Tell us about your dream trip..."></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Inquiry</button>
+          <p id="form-status" style="margin-top:1rem; text-align:center; font-size:0.95rem;"></p>
+        </form>
+
+        <div class="contact-info fade-in">
+          <div class="info-item"><div class="info-icon">📍</div><div><h4>Office Address</h4><p>248 Market Street, Suite 500<br>San Francisco, CA 94103</p></div></div>
+          <div class="info-item"><div class="info-icon">📞</div><div><h4>Phone</h4><p>+1 (555) 010-2024<br>Mon–Sat, 8am–8pm PST</p></div></div>
+          <div class="info-item"><div class="info-icon">✉️</div><div><h4>Email</h4><p>hello@voyara.com<br>support@voyara.com</p></div></div>
+          <div class="info-item"><div class="info-icon">🌐</div><div><h4>Hours</h4><p>24/7 traveler support<br>Office: 8am–8pm daily</p></div></div>
+        </div>
+      </div>
+
+      <iframe class="map fade-in"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-122.412%2C37.785%2C-122.392%2C37.795&layer=mapnik"
+        title="Voyara Office Location"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="logo">Voyara<span>.</span></div><p style="margin-top:0.75rem;">Crafting unforgettable journeys since 2015.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li><li><a href="#">Terms</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>hello@voyara.com</li><li>+1 (555) 010-2024</li><li>San Francisco, CA</li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 Voyara Travels. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

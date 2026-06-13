@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — Voyara Travels</title>
+  <meta name="description" content="Browse 12 curated destinations across Asia, Europe, America and adventure trails." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Voyara<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Destinations</h1>
+      <p>12 dream trips, ready when you are.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters fade-in">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="asia">Asia</button>
+        <button class="filter-btn" data-filter="europe">Europe</button>
+        <button class="filter-btn" data-filter="america">America</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card fade-in" data-category="asia">
+          <img class="card-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80" alt="Bali">
+          <div class="card-body"><span class="card-country">Indonesia</span><h3>Bali</h3>
+            <div class="card-actions"><span class="card-price">$899 / person</span><button class="btn btn-secondary book-btn" data-dest="Bali">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="asia">
+          <img class="card-img" src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=800&q=80" alt="Tokyo">
+          <div class="card-body"><span class="card-country">Japan</span><h3>Tokyo</h3>
+            <div class="card-actions"><span class="card-price">$1,499 / person</span><button class="btn btn-secondary book-btn" data-dest="Tokyo">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="asia adventure">
+          <img class="card-img" src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&q=80" alt="Thailand">
+          <div class="card-body"><span class="card-country">Thailand</span><h3>Phuket</h3>
+            <div class="card-actions"><span class="card-price">$799 / person</span><button class="btn btn-secondary book-btn" data-dest="Phuket">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="europe">
+          <img class="card-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris">
+          <div class="card-body"><span class="card-country">France</span><h3>Paris</h3>
+            <div class="card-actions"><span class="card-price">$1,299 / person</span><button class="btn btn-secondary book-btn" data-dest="Paris">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="europe">
+          <img class="card-img" src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800&q=80" alt="Venice">
+          <div class="card-body"><span class="card-country">Italy</span><h3>Venice</h3>
+            <div class="card-actions"><span class="card-price">$1,199 / person</span><button class="btn btn-secondary book-btn" data-dest="Venice">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="europe">
+          <img class="card-img" src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=800&q=80" alt="Santorini">
+          <div class="card-body"><span class="card-country">Greece</span><h3>Santorini</h3>
+            <div class="card-actions"><span class="card-price">$1,099 / person</span><button class="btn btn-secondary book-btn" data-dest="Santorini">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="europe">
+          <img class="card-img" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=800&q=80" alt="Barcelona">
+          <div class="card-body"><span class="card-country">Spain</span><h3>Barcelona</h3>
+            <div class="card-actions"><span class="card-price">$999 / person</span><button class="btn btn-secondary book-btn" data-dest="Barcelona">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="america">
+          <img class="card-img" src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80" alt="New York">
+          <div class="card-body"><span class="card-country">USA</span><h3>New York</h3>
+            <div class="card-actions"><span class="card-price">$1,399 / person</span><button class="btn btn-secondary book-btn" data-dest="New York">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="america">
+          <img class="card-img" src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=800&q=80" alt="Rio">
+          <div class="card-body"><span class="card-country">Brazil</span><h3>Rio de Janeiro</h3>
+            <div class="card-actions"><span class="card-price">$1,099 / person</span><button class="btn btn-secondary book-btn" data-dest="Rio">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="america adventure">
+          <img class="card-img" src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&q=80" alt="Peru">
+          <div class="card-body"><span class="card-country">Peru</span><h3>Machu Picchu</h3>
+            <div class="card-actions"><span class="card-price">$1,499 / person</span><button class="btn btn-secondary book-btn" data-dest="Machu Picchu">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="adventure">
+          <img class="card-img" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Iceland">
+          <div class="card-body"><span class="card-country">Iceland</span><h3>Iceland Highlands</h3>
+            <div class="card-actions"><span class="card-price">$1,699 / person</span><button class="btn btn-secondary book-btn" data-dest="Iceland">Book Now</button></div></div>
+        </div>
+        <div class="card fade-in" data-category="adventure africa">
+          <img class="card-img" src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80" alt="Kenya">
+          <div class="card-body"><span class="card-country">Kenya</span><h3>Safari Maasai Mara</h3>
+            <div class="card-actions"><span class="card-price">$1,899 / person</span><button class="btn btn-secondary book-btn" data-dest="Kenya">Book Now</button></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="logo">Voyara<span>.</span></div><p style="margin-top:0.75rem;">Crafting unforgettable journeys since 2015.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li><li><a href="#">Terms</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>hello@voyara.com</li><li>+1 (555) 010-2024</li><li>San Francisco, CA</li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 Voyara Travels. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

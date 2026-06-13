@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voyara Travels — Your Journey Begins Here</title>
+  <meta name="description" content="Discover the world with Voyara Travels. Curated trips to 100+ destinations across Asia, Europe and America." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Voyara<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/destinations.html">Destinations</a></li>
+        <li><a href="pages/packages.html">Packages</a></li>
+        <li><a href="pages/about.html">About</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your Journey Begins Here</h1>
+      <p class="tagline">Handcrafted travel experiences to the world's most extraordinary places.</p>
+      <form id="search-form" class="search-bar">
+        <input type="text" placeholder="Search destinations e.g. Bali, Paris, Tokyo..." />
+        <button type="submit" class="btn btn-primary">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Featured Destinations -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Featured Destinations</h2>
+        <p>Six places our travelers can't stop talking about this season.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80" alt="Bali" />
+          <div class="card-body">
+            <span class="card-country">Indonesia</span>
+            <h3>Bali Paradise</h3>
+            <p>Beaches, temples and rice terraces.</p>
+            <div class="card-actions"><span class="card-price">$899</span><button class="btn btn-secondary book-btn" data-dest="Bali">Book Now</button></div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris" />
+          <div class="card-body">
+            <span class="card-country">France</span>
+            <h3>Romantic Paris</h3>
+            <p>City of lights and timeless charm.</p>
+            <div class="card-actions"><span class="card-price">$1,299</span><button class="btn btn-secondary book-btn" data-dest="Paris">Book Now</button></div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=800&q=80" alt="Tokyo" />
+          <div class="card-body">
+            <span class="card-country">Japan</span>
+            <h3>Vibrant Tokyo</h3>
+            <p>Neon nights and ancient traditions.</p>
+            <div class="card-actions"><span class="card-price">$1,499</span><button class="btn btn-secondary book-btn" data-dest="Tokyo">Book Now</button></div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800&q=80" alt="Venice" />
+          <div class="card-body">
+            <span class="card-country">Italy</span>
+            <h3>Venice Canals</h3>
+            <p>Gondola rides through history.</p>
+            <div class="card-actions"><span class="card-price">$1,199</span><button class="btn btn-secondary book-btn" data-dest="Venice">Book Now</button></div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=800&q=80" alt="Santorini" />
+          <div class="card-body">
+            <span class="card-country">Greece</span>
+            <h3>Santorini Sunsets</h3>
+            <p>Whitewashed cliffs above the Aegean.</p>
+            <div class="card-actions"><span class="card-price">$1,099</span><button class="btn btn-secondary book-btn" data-dest="Santorini">Book Now</button></div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <img class="card-img" src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80" alt="New York" />
+          <div class="card-body">
+            <span class="card-country">USA</span>
+            <h3>New York City</h3>
+            <p>The city that never sleeps.</p>
+            <div class="card-actions"><span class="card-price">$1,399</span><button class="btn btn-secondary book-btn" data-dest="New York">Book Now</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" style="background: linear-gradient(180deg, #fffaf3, #fff1e0);">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Why Choose Voyara</h2>
+        <p>Boutique service, big-trip results.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="feature fade-in"><div class="feature-icon">✈️</div><h3>Best Flights</h3><p>Direct partnerships with 200+ airlines.</p></div>
+        <div class="feature fade-in"><div class="feature-icon">🏨</div><h3>Top Hotels</h3><p>Hand-picked stays at every price point.</p></div>
+        <div class="feature fade-in"><div class="feature-icon">🌍</div><h3>Local Guides</h3><p>Expert insiders in every destination.</p></div>
+        <div class="feature fade-in"><div class="feature-icon">🛟</div><h3>24/7 Support</h3><p>Real humans, anytime, anywhere.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo">Voyara<span>.</span></div>
+          <p style="margin-top:0.75rem;">Crafting unforgettable journeys since 2015. Travel boldly, return changed.</p>
+        </div>
+        <div><h4>Explore</h4><ul>
+          <li><a href="pages/destinations.html">Destinations</a></li>
+          <li><a href="pages/packages.html">Packages</a></li>
+          <li><a href="pages/about.html">About</a></li>
+        </ul></div>
+        <div><h4>Support</h4><ul>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul></div>
+        <div><h4>Contact</h4><ul>
+          <li>hello@voyara.com</li>
+          <li>+1 (555) 010-2024</li>
+          <li>San Francisco, CA</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 Voyara Travels. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

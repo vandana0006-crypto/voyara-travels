@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Packages — Voyara Travels</title>
+  <meta name="description" content="Budget, Standard and Premium travel packages with flights, hotels and meals included." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Voyara<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Travel Packages</h1>
+      <p>Three ways to wander. One unforgettable trip.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        <div class="package fade-in">
+          <h3>Budget</h3>
+          <p>Smart travel for the curious explorer.</p>
+          <div class="price">$599<span> / person</span></div>
+          <ul class="package-features">
+            <li>✈️ Economy flights</li>
+            <li>🏨 4 hotel nights (3-star)</li>
+            <li>🍽️ Daily breakfast</li>
+            <li>🚌 Group transfers</li>
+            <li>🗺️ 2 guided tours</li>
+          </ul>
+          <button class="btn btn-outline book-btn" data-dest="Budget package">Choose Budget</button>
+        </div>
+
+        <div class="package featured fade-in">
+          <div class="badge">Most Popular</div>
+          <h3>Standard</h3>
+          <p>The balanced trip, perfectly tuned.</p>
+          <div class="price">$1,199<span style="color:rgba(255,255,255,0.7);"> / person</span></div>
+          <ul class="package-features">
+            <li>✈️ Premium economy flights</li>
+            <li>🏨 7 hotel nights (4-star)</li>
+            <li>🍽️ Breakfast & dinner</li>
+            <li>🚗 Private transfers</li>
+            <li>🗺️ 5 guided tours</li>
+            <li>🛟 24/7 concierge</li>
+          </ul>
+          <button class="btn btn-primary book-btn" data-dest="Standard package">Choose Standard</button>
+        </div>
+
+        <div class="package fade-in">
+          <h3>Premium</h3>
+          <p>White-glove luxury, every detail handled.</p>
+          <div class="price">$2,499<span> / person</span></div>
+          <ul class="package-features">
+            <li>✈️ Business class flights</li>
+            <li>🏨 10 hotel nights (5-star)</li>
+            <li>🍽️ All meals + signature dining</li>
+            <li>🚙 Private chauffeur</li>
+            <li>🗺️ Unlimited private tours</li>
+            <li>🥂 Exclusive experiences</li>
+            <li>🛟 Dedicated trip manager</li>
+          </ul>
+          <button class="btn btn-outline book-btn" data-dest="Premium package">Choose Premium</button>
+        </div>
+      </div>
+
+      <div class="section-title fade-in" style="margin-top:5rem;">
+        <h2>Compare Packages</h2>
+        <p>What's included at every level.</p>
+      </div>
+
+      <div style="overflow-x:auto;">
+      <table class="compare-table fade-in">
+        <thead>
+          <tr><th>Feature</th><th>Budget</th><th>Standard</th><th>Premium</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Flight class</td><td>Economy</td><td>Premium Economy</td><td>Business</td></tr>
+          <tr><td>Hotel nights</td><td>4</td><td>7</td><td>10</td></tr>
+          <tr><td>Hotel rating</td><td>3-star</td><td>4-star</td><td>5-star</td></tr>
+          <tr><td>Meals</td><td>Breakfast</td><td>Breakfast + Dinner</td><td>All meals</td></tr>
+          <tr><td>Transfers</td><td>Group</td><td>Private</td><td>Chauffeur</td></tr>
+          <tr><td>Guided tours</td><td>2</td><td>5</td><td>Unlimited</td></tr>
+          <tr><td>24/7 concierge</td><td class="cross">✗</td><td class="check">✓</td><td class="check">✓</td></tr>
+          <tr><td>Dedicated manager</td><td class="cross">✗</td><td class="cross">✗</td><td class="check">✓</td></tr>
+          <tr><td>Travel insurance</td><td class="cross">✗</td><td class="check">✓</td><td class="check">✓</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="logo">Voyara<span>.</span></div><p style="margin-top:0.75rem;">Crafting unforgettable journeys since 2015.</p></div>
+        <div><h4>Explore</h4><ul><li><a href="destinations.html">Destinations</a></li><li><a href="packages.html">Packages</a></li><li><a href="about.html">About</a></li></ul></div>
+        <div><h4>Support</h4><ul><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li><li><a href="#">Terms</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>hello@voyara.com</li><li>+1 (555) 010-2024</li><li>San Francisco, CA</li></ul></div>
+      </div>
+      <div class="footer-bottom">© 2025 Voyara Travels. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
